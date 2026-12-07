@@ -307,5 +307,4 @@ La instalación en otro ordenador no se ha probado.
 | `.github/workflows/pages.yml` | Build y despliegue en GitHub Pages |
 | `Plan General (checklist).md` | Guía por fases y comprobaciones realizadas |
 
-`.claude/launch.json` permite arrancar los dos Dash desde el panel de vista previa de Claude.
 `data/` (Excel reales) está ignorada por Git.

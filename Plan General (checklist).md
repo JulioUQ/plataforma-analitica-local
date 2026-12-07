@@ -834,7 +834,7 @@ Detalle e instrucciones para repetirlo en `etl/n8n/README.md`.
 
 - [X] README de la raíz revisado frente a los pasos reales: preparar SQL Server, levantar n8n, cargar credenciales, cargar el CSV, crear el entorno con Python 3.13 y arrancar Dash. Todos los archivos que usa están en el commit.
 - [X] Contenido versionado revisado: sin la contraseña actual ni la anterior, sin `.env`, `.venv`, `.venv_old_py312`, `01_Contraseñas`, `Programas/` ni `__pycache__`; `.env.example` con marcador; exports de n8n sin datos fijados (`pinData` vacío) ni secretos.
-- [X] `.claude/launch.json` incluido: usa rutas relativas al checkout (`.venv\Scripts\python.exe python\dashboard_cobros.py`, puerto 8050) y arranca el dashboard desde el panel de vista previa de Claude.
+- [X] Arranque local de los dashboards con rutas relativas al checkout (`.venv\Scripts\python.exe python\dashboard_cobros.py`, puerto 8050).
 - [X] Base en el estado original al cerrar: 20 cobros, 13533.10, ninguna fila con `actualizado_en`.
 - [X] Commit local de la primera demo.
 
